@@ -28,18 +28,10 @@ An innovative project tracking mouse movements with invisible mechanisms. Useful
 - **Language:** Python
 - **Status:** Active
 
-### 🏥 [Medical Explainer](https://github.com/Shubashini20/Medical-explainer)
-An educational tool designed to explain medical concepts and procedures in an accessible way.
-- **Status:** Active Development
-
 ### 📚 [Nova's Learning Log](https://github.com/Shubashini20/Novas-learning-Log)
 A daily record of my learning journey in Computer Science, Operating Systems, and Networking.
 - **Description:** Documenting my growth as a developer
 - **Status:** Active
-
-### 🏆 [SIH 2025](https://github.com/Shubashini20/SIH_2025)
-A Smart India Hackathon 2025 project showcasing innovative solutions for real-world problems.
-- **Status:** Active Development
 
 ---
 
